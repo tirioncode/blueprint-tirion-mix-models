@@ -1,8 +1,10 @@
 # How to mix multiple models in one Tirion session
 
-Author: [Taylor Luttrell-Williams](mailto:taylor.luttrell-williams@sonarsource.com)
+> Last updated: December 2026
+>
+> The observed output reflects its recorded environment and may differ by release. Check the current documentation before using these instructions in a live environment.
 
-This guide is a follow-up to “How to install Tirion and build your first project” and builds off of the Tirion-generated website therein.
+This guide is a follow-up to [How to install Tirion and build your first project] (https://github.com/tirioncode/blueprint-tirion-install-and-setup) and builds off of the Tirion-generated website therein.
 
 Night Shift, a late-night coffee pop-up, lists its hours, but is the shop open right now? In this guide, we’ll add a badge to answer that question, using the CST time zone (not the visitor’s time zone, necessarily). For this specific implementation, I use GPT-6 Astra to decide the rule, GPT-6.2 Sol to implement it, and GPT-6 Luna to test it, but feel free to use the providers and models that you prefer. The plan, edit, and test all stay fresh in one conversation despite leveraging different models.
 
