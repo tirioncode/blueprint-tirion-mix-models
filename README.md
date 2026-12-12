@@ -60,4 +60,4 @@ If Luna changes the code, confirm both checks pass after the edit and refresh th
 
 * /config establishes the models for Plan and Build (but also Ask, Orchestrate, and Freehand). The last /model selection changes the model for the active role in this session; you don’t have to replace your configured Build default to run one test.
 
-* All three models in the guide are from OpenAI. With another provider connected and its models available, you can also [mix providers in one Tirion session (https://tirioncode.com/blog/introducing-tirion/).
+* All three models in the guide are from OpenAI. With another provider connected and its models available, you can also [mix providers in one Tirion session](https://tirioncode.com/blog/introducing-tirion/).
